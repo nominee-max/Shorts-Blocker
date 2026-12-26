@@ -1,0 +1,9 @@
+ytd-reel-shelf-renderer,
+ytd-rich-shelf-renderer[is-shorts],
+ytm-reel-shelf-renderer,
+ytd-guide-entry-renderer:has(a[title = "Shorts"]),
+a[href^="/shorts"],
+a[href^="/reels/"] {
+    display: none !important;
+}
+
